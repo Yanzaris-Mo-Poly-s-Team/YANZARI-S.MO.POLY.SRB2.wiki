@@ -1,6 +1,4 @@
-# Welcome to the Yanzari Mo Poly wiki!
+# Welcome to the Yanzari's WokiPedialy!
 
-We will try to post content here\
-starting on the 29th (tomorrow), if all goes well.
-
-There's nothing here yet.
+I don't have time to write anything here right now,\
+wait a little while and I'll write.
