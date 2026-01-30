@@ -53,7 +53,7 @@ and the one that truly handles Yanzari's Mo Poly is ***YMP:IMT***.
 # Functions of YMP:IMT
 `Yanzari's Mo Poly: Internal Mod Table` will be represented with YMP.\
 This is a ****private API****; the related public API is ***YMKP (Yanzari's Modding Kit Poly)***.\
-"Name | Type" means that you must use the specific type; this is only for documentation purposes.\
+"Name : Type" means that you must use the specific type; this is only for documentation purposes.\
 You should use something that returns this specific type and put it in the function.\
 Arguments between [ and ] mean that it is optional.
 Arguments between `*` and `*` mean that it is mandatory in certain cases.
