@@ -76,8 +76,10 @@ otherwise, it returns `Null`.
 You get the io class from the mod,\
 which allows you to access external files in the mod, here: ympio is an object of the Io class.
 
-### `ympio:OpenLocal(path : string,mode : string)` -> class `YanzMoPoly:IoFile`
-Returns an IO file from Yanzari's Mo Poly.
+### `ympio:OpenLocal(path : string,mode : string[,storage : boolean])` -> class `YanzMoPoly:IoFile`
+Returns an IO file from Yanzari's Mo Poly.\
+If `storage` was `true`, it means the file is a container file (a kind of `.zip` file).\
+If `storage` is set to `false`, it is not a container file.
 
 Here,\
 file is an object of the `YanzMoPoly:IoFile` class.
@@ -85,7 +87,12 @@ file is an object of the `YanzMoPoly:IoFile` class.
 #### `file:Write(...)` -> `Null`
 Write something in the file.
 
-If you exceed the 1MB limit of `srb2 lua`, it will throw an error.
+If you exceed the 1MB limit of `SRB2 Lua`, it will throw an error.
+
+If the file is a container, it takes the overflowing file and places it in another file, like this:\
+`file_[name]_x.dat`
+
+`x` in this example is a number.
 
 #### `file:Type()` -> `String`
 It gives you a String; if the file is closed, it says "Closed";\
@@ -97,10 +104,8 @@ It attempts to read the file;
 if it fails, it throws an error;\
 if it succeeds, it returns what it read.
 
-### `ympio:Close(path : string)` -> `Null`
-close a file
-
-
+#### `file:Close()` -> `Null`
+close the file
 
 ---
 > There will be new functions here soon.
