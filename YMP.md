@@ -1,3 +1,6 @@
+|⚠️The page has missing content; please add the missing content or wait for someone else to add it|
+|:------:|
+
 # What is YMP?
 ***YMP (Yanzari's Mo Poly)*** is the mod itself;\
 everything the mod does is within it.
