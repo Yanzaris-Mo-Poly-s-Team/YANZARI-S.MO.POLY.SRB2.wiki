@@ -1,22 +1,57 @@
 |⚠️The page has missing content; please add the missing content or wait for someone else to add it|
 |:------:|
 
-# What is YMP?
-***YMP (Yanzari's Mo Poly)*** is the mod itself;\
-everything the mod does is within it.
-YMP is internal and private;\
-it controls the Mod and many other things!
+# What is Yanzari's Mo Poly?
+Yanzari's Mo Poly or YMP is a HUGE mod made for SRB2. It uses Lua,\
+and you can use Lua and C to compile the mod (the mod becomes a .pk3 file after compiling).
+
+the Mod has/will have/already has these characters: sonic from `sonic and the fallen star`, tails from `sonic and the fallen star`, amy from `sonic and the moon facility`.
+
+The mod will include maps (using assets from these games, but the maps are inspired by them) from `Super Cat Tales`, `Super Phantom Cat`, and even `Sonic and the Fallen Star`.
+
+The mod is entirely made in `SRB2 Lua`.
+
+# Can Yanzari's Mo Poly run on SRB2VR or SRB2 Mobile?
+Yes, only if they are on 2.2.15 or later.
+
+# How does Yanzari's Mo Poly work?
+It works like this: SRB2 Lua runs its scripts using the SRB2 API. Yanzari's Mo Poly uses the SRB2 Lua API; SRB2 Lua compiles the scripts and then executes them.
+
+# How can I download it?
+Follow these steps:
+1. clone the repository
+2. then compile Yanzari's Mo Poly to generate a .pk3 file
+3. use addfile on the .pk3 and you're done
+
+the same thing with Yanzari's Mo Poly++ (YMP++)
+
+# Who is making Yanzari's Mo Poly?
+At the moment I'm updating this wiki, it's only Yanzari.
+
+# Does the mod have its own HUD?
+Yes, who manages it internally is `Yanzari's Mo Poly: Internal Hud Manager` (`YMP:IHM`).
+
+# What if I want to make a mod for Yanzari's Mo Poly?
+YMKP (Yanzari's Modding Kit Poly) has what you need:\
+a public API that can help you modding for Yanzari's Modding Kit Poly.\
+It even has a math library for Yanzari's Modding Kit Poly. Use `API:Math()` for the math library and `API:Bit()` for the bit library.
+
+# What is Yanzari's Mo Poly like internally?
+He has a loader called `Yanzari's Mo Poly: File Loader`, which loads the files.\
+`Yanzari's Mo Poly: Internal Mod Table` is the official name of the Mod's Internal Table.\
+`Yanzari's Mo Poly: Internal Mod Table` (or `YMP:IMT`) contains everything the mod executes; it is private, and only the mod can access and modify it.\
+`Yanzari's Mo Poly: Internal Mod Manager` (or `YMP:IMM`) is the Mod Manager; it helps Yanzari's Mo Poly stay private.
 
 # What happens if I access YMP?
-When we say "Access YMP," we're referring to Yanzari's Mo Poly Table;\
+When we say "Access YMP," we're referring to `Yanzari's Mo Poly Table` (YanzMoPoly);\
 it controls everything in the mod, internal things, etc.\
 
-If you were to attempt to access Yanzari's Mo Poly Table (YanzMoPoly),\
-you would receive an error, but... internally, YanzMoPoly is a decoy,\
-and the one that truly handles Yanzari's Mo Poly is ***Yanzari's Mo Poly: File Manager***.
+If you were to attempt to access `Yanzari's Mo Poly Table` (`YanzMoPoly`),\
+you would receive an error, but... internally, `YanzMoPoly` is a decoy,\
+and the one that truly handles Yanzari's Mo Poly is ***YMP:IMT***.
 
-# Functions of Yanzari's Mo Poly Table
-Yanzari's Mo Poly Table will be represented with YMP.\
+# Functions of YMP:IMT
+`Yanzari's Mo Poly: Internal Mod Table` will be represented with YMP.\
 This is a ****private API****; the related public API is ***YMKP (Yanzari's Modding Kit Poly)***.\
 "Name | Type" means that you must use the specific type; this is only for documentation purposes.\
 You should use something that returns this specific type and put it in the function.\
@@ -109,3 +144,6 @@ close the file
 
 ---
 > There will be new functions here soon.
+
+# Links
+Access this [page](https://github.com/Yanzaris-Mo-Poly-s-Team/YANZARI-S.MO.POLY.SRB2/wiki/_Yanzari's-Mo-Poly's-Plans) to see Yanzari's Mo Poly's plans. 
