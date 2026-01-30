@@ -73,7 +73,7 @@ otherwise, it returns `Null`.
 You get the io class from the mod,\
 which allows you to access external files in the mod, here: ympio is an object of the Io class.
 
-### `ympio:OpenLocal(path,mode)` -> class `YanzMoPoly:IoFile`
+### `ympio:OpenLocal(path : string,mode : string)` -> class `YanzMoPoly:IoFile`
 Returns an IO file from Yanzari's Mo Poly.
 
 Here,\
@@ -88,14 +88,16 @@ If you exceed the 1MB limit of `srb2 lua`, it will throw an error.
 It gives you a String; if the file is closed, it says "Closed";\
 if the file is open, it says "Open".
 
-#### `file:Read(mode)` -> `String`
+#### `file:Read(mode : string)` -> `String`
 It attempts to read the file;
 
 if it fails, it throws an error;\
 if it succeeds, it returns what it read.
 
-### `ympio:Close(path)` -> `Null`
+### `ympio:Close(path : string)` -> `Null`
 close a file
+
+
 
 ---
 > There will be new functions here soon.
